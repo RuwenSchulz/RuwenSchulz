@@ -1,6 +1,6 @@
 ### Ruwen Schulz
 
-I'm a theoretical physicist at Heidelberg University. I started out with spin systems in condensed matter, quantum field theory and the functional renormalisation group. These days I work on heavy-ion collisions and the quark–gluon plasma. I simulate them with hydrodynamics and kinetic theory, and I'm most interested in hydrodynamic attractors, which tell you when a fluid description starts to work.
+I'm a theoretical physicist at Heidelberg University. I started out with spin systems in condensed matter, quantum field theory and the functional renormalisation group. These days I work on heavy-ion collisions and the quark–gluon plasma. I simulate them with hydrodynamics and kinetic theory, and I'm most interested in hydrodynamic attractors, the universal solutions that remain once the memory of the initial state has been washed away.
 
 <p>
   <a href="https://github.com/RuwenSchulz/FiVoHydro.jl"><img src="https://raw.githubusercontent.com/RuwenSchulz/FiVoHydro.jl/HEAD/docs/figures/event.gif" alt="One event in 2+1D hydrodynamics with a diffusing charge" width="32%"></a>
