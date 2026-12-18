@@ -20,8 +20,10 @@ I also contribute to [Fluidum.jl](https://github.com/fafafrens/Fluidum.jl).
 
 #### Publications
 
-- [Müller–Israel–Stewart versus Langevin description of charm-quark transport in an expanding quark–gluon plasma](https://arxiv.org/abs/2612.11028), with F. Capellino and S. Masciocchi, submitted to Phys. Rev. C, December 2026
-- [Multi-scattering processes and spectral properties of low-energy QCD](https://arxiv.org/abs/2608.18853), with K. Kockler, J. M. Pawlowski, F. R. Sattler and J. Wessely, submitted to Eur. Phys. J. C, August 2026
+- [Müller–Israel–Stewart versus Langevin description of charm-quark transport in an expanding quark–gluon plasma](https://arxiv.org/abs/2612.11028), with F. Capellino and S. Masciocchi, arXiv December 2026, submitted to Phys. Rev. C
+- [Multi-scattering processes and spectral properties of low-energy QCD](https://arxiv.org/abs/2608.18853), with K. Kockler, J. M. Pawlowski, F. R. Sattler and J. Wessely, arXiv August 2026, submitted to Eur. Phys. J. C
+
+Both are also on [INSPIRE](https://inspirehep.net/authors/3243895).
 
 #### Talks
 
