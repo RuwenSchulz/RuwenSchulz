@@ -1,31 +1,40 @@
-### Ruwen Schulz
+I'm a theoretical physicist at Heidelberg University. I work on heavy-ion collisions and the quark–gluon plasma, and I'm most interested in hydrodynamic attractors, the universal solutions that remain once the memory of the initial state has been washed away. Before that I worked on spin chains and on the functional renormalisation group.
 
-I'm a theoretical physicist at Heidelberg University. I started out with spin systems in condensed matter, quantum field theory and the functional renormalisation group. These days I work on heavy-ion collisions and the quark–gluon plasma. I simulate them with hydrodynamics and kinetic theory, and I'm most interested in hydrodynamic attractors, the universal solutions that remain once the memory of the initial state has been washed away.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RuwenSchulz/FiVoHydro.jl"><img src="img/fivohydro.gif" width="100%" alt="Temperature and flow of one event in 2+1D hydrodynamics"></a>
+      <b><a href="https://github.com/RuwenSchulz/FiVoHydro.jl">FiVoHydro.jl</a></b><br>
+      Viscous hydrodynamics with a diffusing charge
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RuwenSchulz/LangevInMedium.jl"><img src="img/langevinmedium.gif" width="100%" alt="Charm quarks in an expanding medium"></a>
+      <b><a href="https://github.com/RuwenSchulz/LangevInMedium.jl">LangevInMedium.jl</a></b><br>
+      Langevin particles in an evolving medium
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RuwenSchulz/SpectralQuarkMeson"><img src="img/spectralquarkmeson.png" width="100%" alt="Spectral functions of the sigma meson and the pion"></a>
+      <b><a href="https://github.com/RuwenSchulz/SpectralQuarkMeson">SpectralQuarkMeson</a></b><br>
+      Spectral functions with the FRG, my master thesis
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RuwenSchulz/ED_Heisenberg_model"><img src="img/spinchain.png" width="100%" alt="Entanglement spectrum of the spin-1 chain"></a>
+      <b><a href="https://github.com/RuwenSchulz/ED_Heisenberg_model">ED_Heisenberg_model</a></b><br>
+      Topological phases of spin chains, my bachelor thesis
+    </td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://github.com/RuwenSchulz/FiVoHydro.jl"><img src="https://raw.githubusercontent.com/RuwenSchulz/FiVoHydro.jl/HEAD/docs/figures/event.gif" alt="One event in 2+1D hydrodynamics with a diffusing charge" width="32%"></a>
-  <a href="https://github.com/RuwenSchulz/LangevInMedium.jl"><img src="https://raw.githubusercontent.com/RuwenSchulz/LangevInMedium.jl/HEAD/docs/figures/expanding_medium.gif" alt="Langevin particles in an expanding medium" width="32%"></a>
-  <a href="https://github.com/RuwenSchulz/IdealHydrodynamics.jl"><img src="https://raw.githubusercontent.com/RuwenSchulz/IdealHydrodynamics.jl/HEAD/docs/figures/blast_waves.gif" alt="Two blast waves run into each other" width="32%"></a>
-</p>
+There is also [IdealHydrodynamics.jl](https://github.com/RuwenSchulz/IdealHydrodynamics.jl) for ideal hydrodynamics in one dimension, and I contribute to [Fluidum.jl](https://github.com/fafafrens/Fluidum.jl).
 
-**[FiVoHydro.jl](https://github.com/RuwenSchulz/FiVoHydro.jl)** solves relativistic viscous fluid dynamics with a diffusing charge, in 1+1D and 2+1D. [DOI 10.5281/zenodo.22790954](https://doi.org/10.5281/zenodo.22790954)
+### Papers
 
-**[LangevInMedium.jl](https://github.com/RuwenSchulz/LangevInMedium.jl)** follows Langevin particles through an evolving medium, on CPU and CUDA. [DOI 10.5281/zenodo.22791006](https://doi.org/10.5281/zenodo.22791006)
+[Müller–Israel–Stewart versus Langevin description of charm-quark transport in an expanding quark–gluon plasma](https://arxiv.org/abs/2612.11028)<br>
+with F. Capellino and S. Masciocchi, 2026
 
-**[IdealHydrodynamics.jl](https://github.com/RuwenSchulz/IdealHydrodynamics.jl)** solves ideal relativistic hydrodynamics in one dimension.
+[Multi-scattering processes and spectral properties of low-energy QCD](https://arxiv.org/abs/2608.18853)<br>
+with K. Kockler, J. M. Pawlowski, F. R. Sattler and J. Wessely, 2026
 
-**[ED_Heisenberg_model](https://github.com/RuwenSchulz/ED_Heisenberg_model)** is exact diagonalisation for spin chains, written for my bachelor thesis.
-
-I also contribute to [Fluidum.jl](https://github.com/fafafrens/Fluidum.jl).
-
-#### Publications
-
-- [Müller–Israel–Stewart versus Langevin description of charm-quark transport in an expanding quark–gluon plasma](https://arxiv.org/abs/2612.11028), with F. Capellino and S. Masciocchi, arXiv December 2026, submitted to Phys. Rev. C
-- [Multi-scattering processes and spectral properties of low-energy QCD](https://arxiv.org/abs/2608.18853), with K. Kockler, J. M. Pawlowski, F. R. Sattler and J. Wessely, arXiv August 2026, submitted to Eur. Phys. J. C
-
-Both are also on [INSPIRE](https://inspirehep.net/authors/3243895).
-
-#### Talks
-
-- [Universality and Attractors of Heavy Quark Transport in Lead-Lead (Pb-Pb) Collisions](https://napp.fudan.edu.cn/event/381/contributions/1877/attachments/823/1402/athic2026_schulz.pdf), 11th Asian Triangle Heavy-Ion Conference, Shanghai, November 2026
-- [Langevin versus hydrodynamic transport of charm quarks in oxygen–oxygen collisions](https://indico.gsi.de/event/25022/contributions/101802/attachments/56882/87631/emmi_lightions26_schulz.pdf), EMMI Workshop on Light-Ion Collisions, Heidelberg, September 2026
+My talks and their slides are on [my website](https://ruwenschulz.github.io/research.html#talks).
